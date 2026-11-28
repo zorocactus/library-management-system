@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title description">
+  <title id="title">Illustration of the Library Management GTK interface</title>
+  <desc id="description">A visual representation of the application window showing the Add Book operation and its book ID, title, and author fields.</desc>
+  <rect width="900" height="560" fill="#eef2f7"/>
+  <rect x="95" y="52" width="710" height="438" rx="14" fill="#ffffff" stroke="#d4dce7" stroke-width="2"/>
+  <path d="M109 52h682a14 14 0 0 1 14 14v46H95V66a14 14 0 0 1 14-14z" fill="#26354a"/>
+  <circle cx="121" cy="82" r="6" fill="#ff6b6b"/>
+  <circle cx="143" cy="82" r="6" fill="#ffd166"/>
+  <circle cx="165" cy="82" r="6" fill="#06d6a0"/>
+  <text x="450" y="87" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="17" text-anchor="middle">Library Management</text>
+
+  <rect x="142" y="137" width="616" height="48" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="163" y="167" fill="#26354a" font-family="Segoe UI, Arial, sans-serif" font-size="16">Add Book</text>
+  <path d="m725 155 9 10 9-10" fill="none" stroke="#53657c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="142" y="225" fill="#26354a" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600">Add a new book</text>
+
+  <text x="142" y="261" fill="#45556b" font-family="Segoe UI, Arial, sans-serif" font-size="15">Book ID:</text>
+  <rect x="142" y="272" width="616" height="38" rx="5" fill="#ffffff" stroke="#b9c5d3" stroke-width="2"/>
+
+  <text x="142" y="341" fill="#45556b" font-family="Segoe UI, Arial, sans-serif" font-size="15">Title:</text>
+  <rect x="142" y="352" width="616" height="38" rx="5" fill="#ffffff" stroke="#b9c5d3" stroke-width="2"/>
+
+  <text x="142" y="421" fill="#45556b" font-family="Segoe UI, Arial, sans-serif" font-size="15">Author:</text>
+  <rect x="142" y="432" width="616" height="38" rx="5" fill="#ffffff" stroke="#b9c5d3" stroke-width="2"/>
+
+  <rect x="142" y="500" width="616" height="42" rx="6" fill="#356ae6"/>
+  <text x="450" y="527" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Add Book</text>
+  <text x="450" y="552" fill="#65758b" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="middle">ILLUSTRATION — NOT A SCREENSHOT</text>
+</svg>

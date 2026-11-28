@@ -7,6 +7,12 @@ A library management system written in C, available in two versions:
 
 Both versions support adding, searching, borrowing, and returning books. Borrow requests for unavailable books are kept in a queue, and recently returned books are tracked with a stack.
 
+## Graphical interface
+
+The following is an illustration of the GTK interface layout, not a screenshot captured from the running application.
+
+![Illustration of the GTK library interface](interface/interface-illustration.svg)
+
 ## Data files
 
 Each version has its own data files:
